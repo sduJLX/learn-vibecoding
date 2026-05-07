@@ -1,0 +1,30 @@
+# SmartFinance API
+
+server:
+  port: "8080"
+  mode: "debug"
+
+database:
+  host: "127.0.0.1"
+  port: 3306
+  user: "root"
+  password: "996633"
+  dbname: "smartfinance"
+
+redis:
+  host: "127.0.0.1"
+  port: 6379
+  password: ""
+  db: 0
+
+jwt:
+  secret: "smartfinance-jwt-secret-key-2026"
+  expiry_hours: 24
+
+llm:
+  api_key: ""
+  base_url: "https://api.deepseek.com/v1"
+  model: "deepseek-chat"
+  temperature: 0.7
+  max_tokens: 2048
+  rate_limit: 5
